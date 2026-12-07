@@ -1,7 +1,7 @@
 {
- "key": "5580a020",
+ "key": "ea565420",
  "stars": 3,
- "contributions": 627,
+ "contributions": 626,
  "repos": 33,
  "followers": 1,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
